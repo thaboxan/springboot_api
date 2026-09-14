@@ -1,0 +1,14 @@
+# Backend (Maven)
+backend/target/
+backend/bin/
+*.class
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
